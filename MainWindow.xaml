@@ -1,0 +1,80 @@
+﻿<Window x:Class="CarSales.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CarSales"
+        mc:Ignorable="d"
+        Title="Car Sales" 
+        Height="450" 
+        Width="800">
+
+    <Grid Margin="10">
+        <!-- Row definitions: 0=Label, 1=Button, 2=DataGrid -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Instruction for user -->
+        <Label Grid.Row="0" 
+               Content="Vyberte prosím XML soubor s prodejními daty z disku."
+               FontSize="14"
+               FontWeight="Bold"
+               Foreground="#2C3E50"
+               Margin="0,0,0,10"
+               HorizontalAlignment="Left"/>
+
+        <!-- Button to load XML file -->
+        <Button Grid.Row="1" 
+                x:Name="LoadButton"
+                Content="Načíst XML soubor" 
+                Width="160" 
+                Height="35" 
+                HorizontalAlignment="Left"
+                FontSize="12"
+                Margin="0,0,0,15"
+                Command="{Binding LoadXmlCommand}"/>
+
+        <!-- Weekend Sales Button -->
+        <Button Grid.Row="1" 
+                x:Name="WeekendSalesButton"
+                Content="Zobrazit víkendové prodeje" 
+                Width="200" 
+                Height="35" 
+                HorizontalAlignment="Left"
+                FontSize="12"
+                Margin="170,0,0,15"
+                Command="{Binding ShowWeekendSalesCommand}"/>
+
+        <!-- DataGrid for all sales -->
+        <DataGrid Grid.Row="2" 
+          x:Name="AllSalesGrid"
+          AutoGenerateColumns="False"
+          IsReadOnly="True"
+          Margin="0,10,0,0"
+          ItemsSource="{Binding Sales}">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Název modelu" 
+                            Binding="{Binding Model}" 
+                            Width="*"/>
+
+                <DataGridTextColumn Header="Datum prodeje" 
+                            Binding="{Binding SaleDate, StringFormat=d.M.yyyy}" 
+                            Width="*"/>
+
+                <DataGridTextColumn Header="Cena (Kč)" 
+                            Binding="{Binding Price, StringFormat=N2}" 
+                            Width="*"/>
+
+                <DataGridTextColumn Header="DPH (%)" 
+                            Binding="{Binding VAT}" 
+                            Width="Auto"/>
+            </DataGrid.Columns>
+
+        </DataGrid>
+
+    </Grid>
+</Window>

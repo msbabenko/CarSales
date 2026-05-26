@@ -1,0 +1,63 @@
+﻿<Window x:Class="CarSales.WeekendSalesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CarSales"
+        mc:Ignorable="d"
+        Title="Výsledky - Víkendové prodeje" 
+        Height="450"
+        Width="500"
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Title -->
+        <Label Grid.Row="0" 
+               Content="Souhrn prodaných vozů o víkendu" 
+               FontSize="14" 
+               FontWeight="Bold" 
+               HorizontalAlignment="Center"
+               Margin="0,0,0,15"/>
+
+        <!-- DataGrid for results -->
+        <DataGrid Grid.Row="1" 
+                  x:Name="WeekendSalesGrid"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  Margin="0,10,0,0"
+                  ItemsSource="{Binding WeekendSales}">
+
+            <DataGrid.Columns>
+
+                <!-- COLUMN 1: Car Model + Price without VAT -->
+                <DataGridTemplateColumn Header="Název modelu / Cena bez DPH" Width="*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Margin="5">
+                                <TextBlock Text="{Binding CarModel}" 
+                                           FontWeight="Bold" 
+                                           FontSize="13"/>
+                                <TextBlock Text="{Binding PriceWithoutVat, StringFormat=N2}" 
+                                           FontSize="11" 
+                                           Foreground="Gray"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+
+                <!-- COLUMN 2: Total Price with VAT -->
+                <DataGridTextColumn Header="Cena s DPH" 
+                                    Binding="{Binding TotalPriceWithVat, StringFormat=N2}" 
+                                    Width="*"/>
+
+            </DataGrid.Columns>
+
+        </DataGrid>
+
+    </Grid>
+</Window>

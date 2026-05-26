@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Sales>
+	<Car>
+		<Model>Škoda Oktávia</Model>
+		<SaleDate>2.12.2010</SaleDate>
+		<Price>500.000,-</Price>
+		<VAT>20</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Felicia</Model>
+		<SaleDate>3.12.2000</SaleDate>
+		<Price>210.000,-</Price>
+		<VAT>20</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Fabia</Model>
+		<SaleDate>4.12.2010</SaleDate>
+		<Price>350.000,-</Price>
+		<VAT>20</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Oktávia</Model>
+		<SaleDate>4.12.2010</SaleDate>
+		<Price>500.000,-</Price>
+		<VAT>20</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Oktávia</Model>
+		<SaleDate>5.12.2010</SaleDate>
+		<Price>500.000,-</Price>
+		<VAT>20</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Fabia</Model>
+		<SaleDate>5.12.2010</SaleDate>
+		<Price>350.000,-</Price>
+		<VAT>20</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Fabia</Model>
+		<SaleDate>6.12.2010</SaleDate>
+		<Price>350.000,-</Price>
+		<VAT>20</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Forman</Model>
+		<SaleDate>4.12.2000</SaleDate>
+		<Price>100.000,-</Price>
+		<VAT>19</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Favorit</Model>
+		<SaleDate>5.12.2000</SaleDate>
+		<Price>80.000,-</Price>
+		<VAT>19</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Forman</Model>
+		<SaleDate>6.12.2000</SaleDate>
+		<Price>100.000,-</Price>
+		<VAT>19</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Felicia</Model>
+		<SaleDate>3.12.2000</SaleDate>
+		<Price>210.000,-</Price>
+		<VAT>19</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Felicia</Model>
+		<SaleDate>2.12.2000</SaleDate>
+		<Price>210.000,-</Price>
+		<VAT>19</VAT>
+	</Car>
+	<Car>
+		<Model>Škoda Oktávia</Model>
+		<SaleDate>7.12.2010</SaleDate>
+		<Price>500.000,-</Price>
+		<VAT>20</VAT>
+	</Car>
+</Sales>
